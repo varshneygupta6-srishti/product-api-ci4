@@ -1,5 +1,5 @@
 .env
-
+env
 /vendor
 
 /writable/cache

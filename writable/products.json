@@ -75,5 +75,14 @@
         "quantity": 18,
         "created_at": "2026-05-18T20:32:05+00:00",
         "updated_at": "2026-05-18T20:32:05+00:00"
+    },
+    {
+        "id": "9891fdc7e5ffc2dc",
+        "name": "charger",
+        "description": "This is good Condition",
+        "price": 7500,
+        "quantity": 18,
+        "created_at": "2026-05-18T22:06:58+00:00",
+        "updated_at": "2026-05-18T22:06:58+00:00"
     }
 ]
