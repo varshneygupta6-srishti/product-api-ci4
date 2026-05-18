@@ -1,0 +1,12 @@
+.env
+
+/vendor
+
+/writable/cache
+/writable/logs
+
+.DS_Store
+Thumbs.db
+
+.vscode
+.idea
